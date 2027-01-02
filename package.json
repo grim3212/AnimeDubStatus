@@ -18,25 +18,25 @@
   },
   "dependencies": {
     "nuxt": "^4.7.1",
-    "vue": "^3.5.46"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@aws-sdk/client-s3": "^3.1181.0",
+    "@aws-sdk/client-s3": "^3.1198.0",
     "@nuxt/eslint": "^1.17.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
-    "aws-cdk": "^2.1149.0",
-    "aws-cdk-lib": "^2.279.0",
+    "@types/aws-lambda": "^8.10.166",
+    "@types/node": "^26.6.12",
+    "aws-cdk": "^2.1153.0",
+    "aws-cdk-lib": "^2.280.0",
     "constructs": "^10.8.1",
     "esbuild": "^0.28.2",
-    "eslint": "^10.16.0",
-    "node-html-parser": "^9.0.22",
+    "eslint": "^10.17.0",
+    "node-html-parser": "^9.0.25",
     "tailwindcss": "^4.3.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.18",
     "typescript": "~5.9",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.5"
   },
   "overrides": {
     "tar": "^8.0.0",
